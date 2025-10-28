@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mariha Malik — Portfolio</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,system-ui,Arial,sans-serif;background:#0f0f1a;color:#fff;line-height:1.6}
+    a{text-decoration:none;color:inherit}
+
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 50px;background:linear-gradient(90deg,#1a103d,#0f0f1a)}
+    .logo{font-weight:700;color:#ff4d94;font-size:20px}
+    nav ul{display:flex;gap:25px;list-style:none}
+    nav a{color:#aaa;font-weight:500;transition:0.3s}
+    nav a:hover{color:#ff4d94}
+
+    /* Hero */
+    .hero{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:60px 50px;background:radial-gradient(circle at top left,#2a1a4a,#0f0f1a)}
+    .hero-text{max-width:550px}
+    .hero-text h1{font-size:48px;margin-bottom:12px}
+    .hero-text h1 span{color:#ff4d94}
+    .hero-text h2{font-size:28px;margin-bottom:20px;background:linear-gradient(90deg,#ff4d94,#ff9966);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .hero-text p{margin-bottom:20px;color:#ccc}
+    .btn{display:inline-block;padding:12px 24px;border-radius:30px;background:linear-gradient(90deg,#ff4d94,#ff9966);color:#fff;font-weight:600;transition:0.3s}
+    .btn:hover{opacity:0.85}
+
+    .hero-img{position:relative}
+    .hero-img img{width:300px;height:300px;border-radius:50%;border:5px solid #ff4d94;object-fit:cover;box-shadow:0 0 40px #ff4d94}
+
+    /* Floating icons */
+    .tech-icon{position:absolute;width:50px;height:50px;border-radius:50%;background:#1e1e2f;display:flex;align-items:center;justify-content:center;box-shadow:0 0 20px rgba(255,77,148,0.6);animation:float 6s ease-in-out infinite}
+    .tech-icon img{width:28px;height:28px}
+
+    .icon1{top:-20px;right:-30px;animation-delay:0s}
+    .icon2{bottom:-20px;right:20px;animation-delay:2s}
+    .icon3{top:40%;left:-40px;animation-delay:4s}
+
+    @keyframes float{
+      0%,100%{transform:translateY(0)}
+      50%{transform:translateY(-20px)}
+    }
+
+    /* Sections */
+    section{padding:60px 50px}
+    h2.section-title{text-align:center;margin-bottom:40px;font-size:32px;color:#ff4d94}
+
+    /* Skills Section */
+    .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px}
+    .skill-card{background:#1e1e2f;padding:20px;border-radius:12px;text-align:center;transition:0.3s}
+    .skill-card:hover{transform:translateY(-6px);background:#2a2a3d;box-shadow:0 0 20px rgba(255,77,148,0.4)}
+    .skill-card img{width:40px;height:40px;margin-bottom:10px}
+    .skill-card h3{font-size:18px;color:#fff}
+
+    /* Projects */
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+    .project{background:#1e1e2f;padding:20px;border-radius:12px}
+    .project img{width:100%;border-radius:10px;margin-bottom:10px}
+    .project h3{margin-bottom:6px}
+
+    /* About */
+    .about{max-width:800px;margin:auto;text-align:center;color:#ddd}
+
+    /* Contact */
+    .contact-form{max-width:600px;margin:auto;background:#1e1e2f;padding:30px;border-radius:12px}
+    .contact-form input,.contact-form textarea{width:100%;padding:12px;margin-bottom:14px;border:none;border-radius:8px}
+    .contact-form button{padding:12px 24px;border:none;border-radius:30px;background:linear-gradient(90deg,#ff4d94,#ff9966);color:#fff;font-weight:600;cursor:pointer}
+    .contact-form button:hover{opacity:0.9}
+
+    footer{text-align:center;padding:20px;color:#888;background:#0f0f1a}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Mariha Malik&lt;/&gt;</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Hi, I’m <span>Mariha Malik</span></h1>
+      <h2>WEB DEVELOPER</h2>
+      <p>Crafting modern, user-focused, responsive, interactive and user-friendly websites with passion, creatvity, and precision. Turning creativity into code to craft impactful websites</p>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=500" alt="Mariha Malik">
+      <div class="tech-icon icon1"><img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" alt="HTML"></div>
+      <div class="tech-icon icon2"><img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" alt="React"></div>
+      <div class="tech-icon icon3"><img src="https://cdn-icons-png.flaticon.com/512/919/919826.png" alt="Node.js"></div>
+    </div>
+  </section>
+
+  <!-- Updated Skills Section -->
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919827.png" alt="HTML">
+        <h3>HTML & CSS</h3>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919828.png" alt="JS">
+        <h3>JavaScript (ES6+)</h3>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" alt="React">
+        <h3>React.js</h3>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" alt="Node">
+        <h3>Node.js & Express</h3>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2772/2772128.png" alt="DB">
+        <h3>MySQL & MongoDB</h3>
+      </div>
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png" alt="Responsive">
+        <h3>Responsive Design</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600" alt="project">
+        <h3>Student Grading System</h3>
+        <p>A student grading system that calculates and manages marks, averages, and grade distribution efficiently.</p>
+      </div>
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600" alt="project">
+        <h3>Legal Law System</h3>
+        <p>A responsive legal website designed for case management, client consultation, and service showcase.</p>
+      </div>
+      <div class="project">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600" alt="project">
+        <h3>Chat Application</h3>
+        <p>Real-time chat app using Node.js, Socket.io, and MongoDB with private/group chats.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+      <p>"I’m Mariha Malik, a dedicated Web Developer with skills in HTML, CSS, JavaScript, React, and Node.js. I aim to build efficient and impactful web applications while continuously improving my knowledge of modern frameworks and tools. My focus is on developing solutions that help people and businesses succeed online.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Mariha Malik | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
